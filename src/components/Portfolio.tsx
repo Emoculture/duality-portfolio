@@ -81,7 +81,7 @@ export default function Portfolio({
               <Mark small />
               <div>
                 <strong>{p.name}</strong>
-                <small>{p.role} · данные для редактирования</small>
+                <small>{p.role}</small>
               </div>
             </div>
           </div>
@@ -94,8 +94,7 @@ export default function Portfolio({
             <span className="serif">Подходящие инструменты.</span>
           </h2>
           <p className="muted">
-            Стек этого сайта и направления работы. Уточните список под свой
-            опыт.
+            Инструменты, с которыми я делаю сайты и интерфейсы.
           </p>
           <div className="skills">
             {p.skills.map((s) => (
@@ -114,7 +113,7 @@ export default function Portfolio({
                 Из идеи <span className="serif">в реальность.</span>
               </h2>
             </div>
-            <span className="micro">SELECTED WORK / 01—04</span>
+            <span className="micro">SELECTED WORK / 01—{String(p.projects.length).padStart(2, "0")}</span>
           </div>
           <label className="project-filter">
             Фильтр проектов{" "}
@@ -225,17 +224,16 @@ export default function Portfolio({
             <br />
             <span className="serif">Давайте обсудим.</span>
           </h2>
-          {p.email ? (
-            <a className="pill" href={`mailto:${p.email}`}>
-              Написать <Arrow />
+          <div className="contact-actions">
+            {p.email && (
+              <a className="pill" href={`mailto:${p.email}`}>
+                Написать на почту <Arrow />
+              </a>
+            )}
+            <a className="pill" href={p.github} target="_blank" rel="noreferrer">
+              GitHub / Emoculture <Arrow />
             </a>
-          ) : (
-            <p className="contact-placeholder">
-              Контакт скоро появится здесь.
-              <br />
-              <small>Владельцу: добавьте email в src/data.ts.</small>
-            </p>
-          )}
+          </div>
         </section>
       </main>
       <footer className="site-footer">

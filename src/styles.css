@@ -619,13 +619,11 @@ h2 .serif {
   font-size: clamp(42px, 6vw, 80px);
   margin: 30px 0;
 }
-.contact-placeholder {
-  font-size: 15px;
-  line-height: 1.7;
-}
-.contact-placeholder small {
-  font-size: 11px;
-  color: #7d866f;
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
 }
 .site-footer {
   padding: 30px 5.5%;
@@ -1375,3 +1373,13 @@ html[data-reduced="true"] {
 .project details {font-size:12px;color:#657452}.project details summary {cursor:pointer}.project details a {text-decoration:underline}
 .project-filter {display:block;font-size:12px;margin:0 0 15px}.project-filter select {margin-left:8px;padding:8px;border:1px solid var(--line);background:transparent;color:inherit;max-width:100%}
 @media(max-width:520px){.project-grid{display:block}.project{grid-template-columns:105px minmax(0,1fr);gap:5px 12px}.project-visual{height:90px}.project-meta{flex-direction:column;align-items:start}.project .project-meta h3{font-size:15px}.project .cut-art strong{font-size:19px}}
+
+.project-visual.quietmix {
+  background: linear-gradient(135deg, #242c4b, #131621);
+  color: #eef2ff;
+}
+.project-visual.vibecoder {
+  background: linear-gradient(135deg, #f1dfb8, #e1b581);
+  color: #493927;
+}
+.project-visual.vibecoder .new-project-title { font-family: monospace; }
